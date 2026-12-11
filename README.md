@@ -20,5 +20,5 @@ Setup and run instructions will go here once the stack is chosen.
 
 ## How we work
 
-`main` is protected: every change goes through a pull request that a teammate approves.
+`main` is protected: every change goes through a pull request approved by @ashura-oss.
 Read [CONTRIBUTING.md](CONTRIBUTING.md) before your first PR.

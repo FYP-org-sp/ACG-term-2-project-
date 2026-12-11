@@ -15,7 +15,7 @@
    git push -u origin feat/12-login-page
    ```
    Then open the PR on GitHub (or `gh pr create`). Fill in the template and write `Closes #12` so the issue closes on merge.
-5. **Get one approval.** A teammate reviews; fix their comments by pushing more commits to the same branch.
+5. **Get approval from @ashura-oss.** They are requested as reviewer automatically; fix review comments by pushing more commits to the same branch. Anyone can leave review comments, but only @ashura-oss's approval unlocks the merge.
 6. **Squash and merge.** The branch is deleted automatically.
 7. Back to step 2 for the next task.
 
